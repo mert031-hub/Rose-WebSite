@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rose Garden Apart Hotel — Alanya, Antalya</title>
+  <meta name="description"
+    content="A boutique coastal retreat in Alanya. Modern comfort, Mediterranean warmth, and timeless atmosphere — crafted for slow moments by the sea.">
+  <meta name="theme-color" content="#D84315">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ═══════════ NAVIGATION ═══════════ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-inner">
+      <a href="#" class="nav-logo" aria-label="Rose Garden Apart Hotel — Home">
+        Rose Garden
+        <span>Apart Hotel</span>
+      </a>
+      <div class="nav-links">
+        <a href="#rooms">Rooms</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#experience">Experience</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#location">Location</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <a href="https://wa.me/905425070195" target="_blank" rel="noopener" class="nav-cta">Book Now</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+    <a href="#rooms" class="mobile-menu-link">Rooms</a>
+    <a href="#amenities" class="mobile-menu-link">Amenities</a>
+    <a href="#experience" class="mobile-menu-link">Experience</a>
+    <a href="#gallery" class="mobile-menu-link">Gallery</a>
+    <a href="#reviews" class="mobile-menu-link">Reviews</a>
+    <a href="#location" class="mobile-menu-link">Location</a>
+    <a href="#faq" class="mobile-menu-link">FAQ</a>
+    <a href="https://wa.me/905425070195" target="_blank" rel="noopener" class="btn-primary">Book Your Stay</a>
+  </div>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" id="hero" aria-label="Welcome to Rose Garden Apart Hotel">
+    <div class="hero-bg" role="img" aria-label="Mediterranean coastal hotel view at sunset"></div>
+    <div class="hero-content">
+      <p class="hero-label">Alanya, Antalya &mdash; Mediterranean Coast</p>
+      <h1 class="hero-title">Where Silence<br>Meets <em>Comfort</em></h1>
+      <p class="hero-subtitle">A boutique coastal retreat crafted for slow moments. Modern comfort, warm hospitality,
+        and the timeless rhythm of the Mediterranean.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/905425070195" target="_blank" rel="noopener" class="btn-primary">
+          Book Your Stay
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="#rooms" class="btn-outline-light">Explore Rooms</a>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ INTRO ═══════════ -->
+  <section class="intro section-pad" aria-label="About Rose Garden Apart Hotel">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-image reveal">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80&auto=format&fit=crop"
+            alt="Elegant hotel room with warm Mediterranean lighting" loading="lazy" width="800" height="1000">
+        </div>
+        <div class="intro-text">
+          <p class="label reveal">Our Story</p>
+          <h2 class="heading-lg reveal reveal-delay-1">Crafted for<br>Slow Moments</h2>
+          <p class="body-lg reveal reveal-delay-2">
+            Nestled in the heart of Alanya, Rose Garden Apart Hotel is a place where the warmth of the Mediterranean
+            meets the quiet comfort of modern living. Every space is designed to feel like a gentle exhale — unhurried,
+            personal, and genuinely welcoming.
+          </p>
+          <p class="body-md reveal reveal-delay-3">
+            With 54 thoughtfully appointed rooms, a sun-drenched pool, and the coast just minutes away, this is where
+            your days unfold at your own pace.
+          </p>
+          <div class="intro-stats reveal reveal-delay-3">
+            <div>
+              <div class="intro-stat-number">54</div>
+              <div class="intro-stat-label">Rooms</div>
+            </div>
+            <div>
+              <div class="intro-stat-number">6</div>
+              <div class="intro-stat-label">Min to Beach</div>
+            </div>
+            <div>
+              <div class="intro-stat-number">20+</div>
+              <div class="intro-stat-label">Years of Warmth</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ROOMS ═══════════ -->
+  <section class="rooms section-pad" id="rooms" aria-label="Room types">
+    <div class="container">
+      <div class="rooms-header">
+        <p class="label reveal">Accommodation</p>
+        <h2 class="heading-lg reveal reveal-delay-1">Spaces Designed<br>for Comfort</h2>
+        <p class="body-lg reveal reveal-delay-2">Each room carries the warmth of natural light, the calm of considered
+          design, and every detail for a restful stay.</p>
+      </div>
+
+      <div class="room-cards">
+        <!-- Room 1 -->
+        <article class="room-card reveal">
+          <div class="room-card-img">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=700&q=80&auto=format&fit=crop"
+              alt="Standard double room with balcony and sea view" loading="lazy" width="700" height="525">
+          </div>
+          <div class="room-card-body">
+            <p class="room-card-tag">Standard</p>
+            <h3 class="room-card-title">Garden Room</h3>
+            <p class="room-card-desc">A calm retreat with a private balcony, warm tones, and everything you need for a
+              comfortable stay.</p>
+            <div class="room-card-features">
+              <span class="room-feature-tag">Double Bed</span>
+              <span class="room-feature-tag">Balcony</span>
+              <span class="room-feature-tag">A/C</span>
+              <span class="room-feature-tag">Kitchenette</span>
+            </div>
+            <div class="room-card-footer">
+              <div class="room-price">
+                Contact <small>for rates</small>
+              </div>
+              <a href="https://wa.me/905425070195" target="_blank" rel="noopener" class="room-link">Inquire &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Room 2 -->
+        <article class="room-card reveal reveal-delay-1">
+          <div class="room-card-img">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d7b148dfc?w=700&q=80&auto=format&fit=crop"
+              alt="Family suite with separate bedroom and living area" loading="lazy" width="700" height="525">
+          </div>
+          <div class="room-card-body">
+            <p class="room-card-tag">Family</p>
+            <h3 class="room-card-title">Family Suite</h3>
+            <p class="room-card-desc">Generous space for families, with separate sleeping areas, a full kitchen, and a
+              view that invites you to stay a little longer.</p>
+            <div class="room-card-features">
+              <span class="room-feature-tag">Separate Bedroom</span>
+              <span class="room-feature-tag">Sofa Bed</span>
+              <span class="room-feature-tag">Kitchen</span>
+              <span class="room-feature-tag">View</span>
+            </div>
+            <div class="room-card-footer">
+              <div class="room-price">
+                Contact <small>for rates</small>
+              </div>
+              <a href="https://wa.me/905425070195" target="_blank" rel="noopener" class="room-link">Inquire &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Room 3 -->
+        <article class="room-card reveal reveal-delay-2">
+          <div class="room-card-img">
+            <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=700&q=80&auto=format&fit=crop"
+              alt="Premium room with panoramic balcony view" loading="lazy" width="700" height="525">
+          </div>
+          <div class="room-card-body">
+            <p class="room-card-tag">Premium</p>
+            <h3 class="room-card-title">Terrace Suite</h3>
+            <p class="room-card-desc">An elevated experience with panoramic views, premium details, and the kind of
+              quiet that makes time feel unhurried.</p>
+            <div class="room-card-features">
+              <span class="room-feature-tag">King Bed</span>
+              <span class="room-feature-tag">Terrace</span>
+              <span class="room-feature-tag">Panoramic</span>
+              <span class="room-feature-tag">Safe</span>
+            </div>
+            <div class="room-card-footer">
+              <div class="room-price">
+                Contact <small>for rates</small>
+              </div>
+              <a href="https://wa.me/905425070195" target="_blank" rel="noopener" class="room-link">Inquire &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ AMENITIES ═══════════ -->
+  <section class="amenities section-pad" id="amenities" aria-label="Hotel amenities">
+    <div class="container">
+      <div class="amenities-header">
+        <p class="label reveal">Amenities</p>
+        <h2 class="heading-lg reveal reveal-delay-1">Every Detail,<br>Considered</h2>
+        <p class="body-lg reveal reveal-delay-2">The comforts that make your stay feel effortless.</p>
+      </div>
+
+      <div class="amenities-grid">
+        <div class="amenity-card reveal">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12h20M2 12a10 10 0 0 0 20 0M2 12a10 10 0 0 1 20 0M6 20c0-2 2-5 6-5s6 3 6 5" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+          </div>
+          <h3 class="amenity-title">Open Pool</h3>
+          <p class="amenity-desc">Sun-warmed water and poolside calm</p>
+        </div>
+
+        <div class="amenity-card reveal reveal-delay-1">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01" />
+            </svg>
+          </div>
+          <h3 class="amenity-title">Free Wi-Fi</h3>
+          <p class="amenity-desc">Complimentary high-speed connection</p>
+        </div>
+
+        <div class="amenity-card reveal reveal-delay-2">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13" rx="2" />
+              <path d="M16 8h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-2" />
+            </svg>
+          </div>
+          <h3 class="amenity-title">Free Parking</h3>
+          <p class="amenity-desc">Private open-air parking area</p>
+        </div>
+
+        <div class="amenity-card reveal reveal-delay-3">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z" />
+            </svg>
+          </div>
+          <h3 class="amenity-title">Air Conditioning</h3>
+          <p class="amenity-desc">Climate-controlled comfort in every room</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <h3 class="amenity-title">Family Friendly</h3>
+          <p class="amenity-desc">Children's playground and family rooms</p>
+        </div>
+
+        <div class="amenity-card reveal reveal-delay-1">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="6" width="22" height="12" rx="2" />
+              <path d="M1 10h22" />
+            </svg>
+          </div>
+          <h3 class="amenity-title">Laundry</h3>
+          <p class="amenity-desc">Professional laundry service</p>
+        </div>
+
+        <div class="amenity-card reveal reveal-delay-2">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+              <line x1="6" y1="1" x2="6" y2="4" />
+              <line x1="10" y1="1" x2="10" y2="4" />
+              <line x1="14" y1="1" x2="14" y2="4" />
+            </svg>
+          </div>
+          <h3 class="amenity-title">Kitchen</h3>
+          <p class="amenity-desc">In-room kitchenette with essentials</p>
+        </div>
+
+        <div class="amenity-card reveal reveal-delay-3">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </div>
+          <h3 class="amenity-title">Garden & Terrace</h3>
+          <p class="amenity-desc">Manicured gardens for quiet moments</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ EXPERIENCE ═══════════ -->
+  <section class="experience section-pad" id="experience" aria-label="Local experiences near the hotel">
+    <div class="container">
+      <div class="experience-header">
+        <p class="label reveal">Discover Alanya</p>
+        <h2 class="heading-lg reveal reveal-delay-1">The Coast<br>at Your Doorstep</h2>
+        <p class="body-lg reveal reveal-delay-2">Ancient history, turquoise waters, and the gentle rhythm of
+          Mediterranean life — all within moments of your room.</p>
+      </div>
+
+      <div class="experience-cards">
+        <article class="exp-card reveal">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80&auto=format&fit=crop"
+            alt="Cleopatra Beach golden sand and turquoise water" loading="lazy" width="600" height="800">
+          <div class="exp-card-overlay">
+            <p class="exp-card-distance">~6 minutes</p>
+            <h3 class="exp-card-title">Cleopatra Beach</h3>
+            <p class="exp-card-desc">Golden sand, crystal-clear waters, and sunsets that stop time.</p>
+          </div>
+        </article>
+
+        <article class="exp-card reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1504512485720-7d83a16ee930?w=600&q=80&auto=format&fit=crop"
+            alt="Damlatas Cave dramatic stalactite formations" loading="lazy" width="600" height="800">
+          <div class="exp-card-overlay">
+            <p class="exp-card-distance">~8 minutes</p>
+            <h3 class="exp-card-title">Damlatas Cave</h3>
+            <p class="exp-card-desc">A natural wonder of ancient stalactites and healing air.</p>
+          </div>
+        </article>
+
+        <article class="exp-card reveal reveal-delay-2">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80&auto=format&fit=crop"
+            alt="Alanya cable car panoramic mountain views" loading="lazy" width="600" height="800">
+          <div class="exp-card-overlay">
+            <p class="exp-card-distance">~7 minutes</p>
+            <h3 class="exp-card-title">Alanya Teleferik</h3>
+            <p class="exp-card-desc">Panoramic views that reveal the full beauty of the coastline.</p>
+          </div>
+        </article>
+
+        <article class="exp-card reveal reveal-delay-3">
+          <img src="https://images.unsplash.com/photo-1555952517-2e8e729e0b44?w=600&q=80&auto=format&fit=crop"
+            alt="Alanya Castle ancient stone walls overlooking the sea" loading="lazy" width="600" height="800">
+          <div class="exp-card-overlay">
+            <p class="exp-card-distance">~17 minutes</p>
+            <h3 class="exp-card-title">Alanya Castle</h3>
+            <p class="exp-card-desc">Centuries of history perched above the Mediterranean.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ GALLERY ═══════════ -->
+  <section class="gallery section-pad" id="gallery" aria-label="Photo gallery">
+    <div class="container">
+      <div class="gallery-header">
+        <p class="label reveal">Gallery</p>
+        <h2 class="heading-lg reveal reveal-delay-1">Moments of Calm</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="g-item reveal" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&q=80&auto=format&fit=crop"
+            alt="Hotel exterior Mediterranean architecture at golden hour" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="g-item reveal reveal-delay-1" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=600&q=80&auto=format&fit=crop"
+            alt="Poolside sunbeds with warm afternoon light" loading="lazy" width="600" height="375">
+        </div>
+        <div class="g-item reveal reveal-delay-2" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&q=80&auto=format&fit=crop"
+            alt="Bright hotel room with crisp white linens" loading="lazy" width="600" height="375">
+        </div>
+        <div class="g-item reveal reveal-delay-1" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80&auto=format&fit=crop"
+            alt="Elegant hotel lobby with natural materials" loading="lazy" width="600" height="375">
+        </div>
+        <div class="g-item reveal reveal-delay-2" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80&auto=format&fit=crop"
+            alt="Hotel garden terrace at sunset" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="g-item reveal reveal-delay-3" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=600&q=80&auto=format&fit=crop"
+            alt="Breakfast detail with fresh fruits and coffee" loading="lazy" width="600" height="375">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ REVIEWS ═══════════ -->
+  <section class="reviews section-pad" id="reviews" aria-label="Guest reviews">
+    <div class="container">
+      <div class="reviews-header">
+        <p class="label reveal">Guest Stories</p>
+        <h2 class="heading-lg reveal reveal-delay-1">What Stays<br>with Our Guests</h2>
+      </div>
+
+      <div class="reviews-score reveal">
+        <div class="score-item">
+          <div class="score-number">3.6</div>
+          <div class="score-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" opacity="0.5">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" opacity="0.2">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <div class="score-source">294 reviews on Google</div>
+        </div>
+        <div style="width:1px;height:48px;background:rgba(0,0,0,0.1)"></div>
+        <div class="score-item">
+          <div class="score-number">3.2</div>
+          <div class="score-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" opacity="0.2">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" opacity="0.2">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <div class="score-source">15 reviews on Tripadvisor</div>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="review-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <p class="review-text">"We stayed as a family of four and felt genuinely welcome from the first moment. Murat
+            and Bugra were incredibly attentive hosts. The rooms were clean and comfortable."</p>
+          <div class="review-author">
+            <div class="review-avatar">O</div>
+            <div>
+              <div class="review-name">Omer Y.</div>
+              <div class="review-date">Google Review</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-1">
+          <div class="review-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <p class="review-text">"A hidden gem in Alanya. The garden is beautiful, the pool area is relaxing, and the
+            location is ideal — beach and restaurants just a short walk away."</p>
+          <div class="review-author">
+            <div class="review-avatar">S</div>
+            <div>
+              <div class="review-name">Sarah K.</div>
+              <div class="review-date">Google Review</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-2">
+          <div class="review-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" opacity="0.2">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <p class="review-text">"Very nice boutique feel for the price. The balcony views are lovely, especially at
+            sunset. Staff speaks multiple languages which made everything easy."</p>
+          <div class="review-author">
+            <div class="review-avatar">M</div>
+            <div>
+              <div class="review-name">Markus D.</div>
+              <div class="review-date">Tripadvisor</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ LOCATION ═══════════ -->
+  <section class="location section-pad" id="location" aria-label="Hotel location">
+    <div class="container">
+      <div class="location-grid">
+        <div class="location-text">
+          <p class="label reveal">Location</p>
+          <h2 class="heading-lg reveal reveal-delay-1">In the Heart<br>of Alanya</h2>
+          <p class="body-lg reveal reveal-delay-2">Steps from the coast, surrounded by history and culture. Everything
+            the Mediterranean offers is within reach.</p>
+
+          <div class="location-list reveal reveal-delay-2">
+            <div class="location-item">
+              <div class="location-item-left">
+                <div class="location-dot"></div>
+                <span class="location-name">Cleopatra Beach</span>
+              </div>
+              <span class="location-time">~6 min</span>
+            </div>
+            <div class="location-item">
+              <div class="location-item-left">
+                <div class="location-dot"></div>
+                <span class="location-name">Damlatas Cave</span>
+              </div>
+              <span class="location-time">~8 min</span>
+            </div>
+            <div class="location-item">
+              <div class="location-item-left">
+                <div class="location-dot"></div>
+                <span class="location-name">Alanya Teleferik</span>
+              </div>
+              <span class="location-time">~7 min</span>
+            </div>
+            <div class="location-item">
+              <div class="location-item-left">
+                <div class="location-dot"></div>
+                <span class="location-name">Alanya Castle</span>
+              </div>
+              <span class="location-time">~17 min</span>
+            </div>
+          </div>
+
+          <div class="location-address reveal reveal-delay-3">
+            <p class="location-address-label">Address</p>
+            <p class="location-address-text">Kadipasa, Sipahiler Cd No:8, 07400<br>Alanya / Antalya, Turkey</p>
+            <p class="location-address-text" style="margin-top: 0.5rem;">
+              <a href="tel:+905425070195" style="color: var(--terracotta);">+90 542 507 01 95</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="location-map reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3199.8!2d31.9943!3d36.5437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14dc8c0648c4f03d%3A0x7f10e0c911b9f7f0!2sRose%20Garden%20Apart%20Hotel!5e0!3m2!1sen!2str!4v1700000000000!5m2!1sen!2str"
+            width="100%" height="100%" style="border:0;min-height:400px;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Rose Garden Apart Hotel location on Google Maps">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FAQ ═══════════ -->
+  <section class="faq section-pad" id="faq" aria-label="Frequently asked questions">
+    <div class="container">
+      <div class="faq-header">
+        <p class="label reveal">Questions</p>
+        <h2 class="heading-lg reveal reveal-delay-1">Good to Know</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            <span>What are the check-in and check-out times?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">Check-in begins at 14:00 and check-out is by 12:00 noon. Early check-in or
+              late check-out may be arranged upon availability — feel free to reach out in advance.</div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-1">
+          <button class="faq-question" aria-expanded="false">
+            <span>Is parking available at the hotel?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">Yes. Complimentary open-air parking is available for all guests directly at
+              the hotel premises.</div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-1">
+          <button class="faq-question" aria-expanded="false">
+            <span>How far is the hotel from Cleopatra Beach?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">Cleopatra Beach is approximately 6 minutes away by car. The coast is easily
+              accessible, and we can assist with directions or transportation if needed.</div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-2">
+          <button class="faq-question" aria-expanded="false">
+            <span>Are the rooms suitable for families?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">Absolutely. We offer family rooms with separate bedrooms and sofa beds. There
+              is also a children's playground on site. Extra beds can be requested for your comfort.</div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-2">
+          <button class="faq-question" aria-expanded="false">
+            <span>Do rooms include a kitchen or kitchenette?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">Yes. All rooms include a kitchenette equipped with a refrigerator, mini
+              fridge, and basic kitchen essentials — ideal for light meals and added independence during your stay.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-3">
+          <button class="faq-question" aria-expanded="false">
+            <span>Is airport transfer available?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">Yes, we arrange transfer services from Gazipasa-Alanya Airport and Antalya
+              Airport. Please contact us before your arrival to coordinate the details.</div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-3">
+          <button class="faq-question" aria-expanded="false">
+            <span>How do I make a reservation?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">You can reach us directly via WhatsApp at +90 542 507 01 95 or by phone. We
+              respond quickly and can help you find the right room and dates for your stay.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FINAL CTA ═══════════ -->
+  <section class="final-cta" aria-label="Book your stay">
+    <div class="container">
+      <div class="final-cta-content">
+        <p class="label reveal">Your Escape Awaits</p>
+        <h2 class="heading-xl reveal reveal-delay-1">Begin Your<br>Mediterranean Story</h2>
+        <p class="body-lg reveal reveal-delay-2">Wake to the warmth of the coast. Let the days unfold gently. Rose
+          Garden is ready whenever you are.</p>
+        <div class="final-cta-actions reveal reveal-delay-3">
+          <a href="https://wa.me/905425070195" target="_blank" rel="noopener" class="btn-primary">
+            Book via WhatsApp
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="tel:+905425070195" class="btn-outline-light">Call Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Rose Garden</div>
+          <div class="footer-brand-sub">Apart Hotel &middot; Alanya</div>
+          <p class="footer-brand-desc">A boutique coastal retreat where warm hospitality meets modern coastal living.
+            Crafted for slow moments by the Mediterranean.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Hotel</h3>
+          <div class="footer-links">
+            <a href="#rooms">Rooms</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Discover</h3>
+          <div class="footer-links">
+            <a href="#experience">Local Experience</a>
+            <a href="#location">Location</a>
+            <a href="#faq">FAQ</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Contact</h3>
+          <div class="footer-links">
+            <a href="tel:+905425070195">+90 542 507 01 95</a>
+            <a href="https://wa.me/905425070195" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="https://maps.google.com/?q=Rose+Garden+Apart+Hotel+Alanya" target="_blank" rel="noopener">Get
+              Directions</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 Rose Garden Apart Hotel. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
+          </a>
+          <a href="#" aria-label="TripAdvisor">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <circle cx="9" cy="12" r="2" />
+              <circle cx="15" cy="12" r="2" />
+              <path d="M7 8l-2 0M17 8l2 0M12 6l0-2" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════ MOBILE BOOKING BAR ═══════════ -->
+  <div class="mobile-booking-bar" id="mobileBookingBar" role="complementary" aria-label="Quick booking">
+    <div class="mobile-booking-text">
+      <strong>Rose Garden</strong>
+      Boutique Coastal Retreat
+    </div>
+    <a href="https://wa.me/905425070195" target="_blank" rel="noopener" class="mobile-booking-btn">Book Now</a>
+  </div>
+
+  <!-- ═══════════ WHATSAPP FLOAT ═══════════ -->
+  <a href="https://wa.me/905425070195" target="_blank" rel="noopener" class="whatsapp-float"
+    aria-label="Contact via WhatsApp">
+    <svg viewBox="0 0 24 24">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <!-- ═══════════ LIGHTBOX ═══════════ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Image preview" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close preview">&times;</button>
+    <img src="" alt="" id="lightboxImg">
+  </div>
+
+  <!-- ═══════════ JAVASCRIPT ═══════════ -->
+  <script src="/script.js"></script>
+</body>
+
+</html>
